@@ -1,0 +1,4 @@
+﻿# Updated: Create Trip model with date and time fields
+from django.test import TestCase
+
+# Create your tests here.
