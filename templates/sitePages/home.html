@@ -1,0 +1,108 @@
+﻿<!-- Updated: Create Seat model -->
+<!-- Updated: Implement custom template tags -->
+<!-- Updated: Create sign in page template -->
+<!-- Updated: Add validation to Train model -->
+{% extends "base.html" %}
+{% load static %}
+{% load tags %}
+{% block head %}
+<link rel="stylesheet" href="{% static 'css/homePage.css' %}">
+{% endblock%}
+{% block title %} Home {% endblock %}
+{% block content %}
+
+<div class="filter" value="{{ trips }}" id="variable">
+    <span><label for="Filter options" id="label1">Filter By</label></span>
+    <br> <br>
+
+    <div id="Filter options">
+
+        <label for="dateOption">Date</label>
+        <input type="date" id="dateOption" name="dateOption"><br>
+
+        <label for="sourceOption">Source</label>
+        <select name="sourceOption" id="sourceOption">
+            <option value="stations" hidden>Stations</option>
+            {% for station in stations %}
+                <option value="{{station.id}}">{{station.stationName}}</option>
+            {% endfor %}
+        </select><br>
+
+        <label for="destOption">Destination</label>
+        <select name="destOption" id="destOption">
+            <option value="stations" hidden>Stations</option>
+            {% for station in stations %}
+                <option value="{{station.id}}">{{station.stationName}}</option>
+            {% endfor %}
+        </select><br>
+
+        <label for="timeOption">Time</label>
+        <input type="time" id="timeOption" name="timeOption"><br>
+
+        <label for="seatNbOption">Number of Seats</label>
+        <input type="text" id="seatNbOption" name="seatNbOption"><br>
+
+    </div>
+    <div id="filterDiv">
+        {{ data | json_script:"trips-data" }}
+        <button class="filterBtns" onclick="filter()">Filter</button>
+        <button class="filterBtns" onclick="reset()">Reset</button>
+    </div>
+</div>
+
+<div class="trips" style="overflow: auto;">
+    {% if errorMsg %}
+        <p class="errorMessage" style="color: red; font-size: 24px;">{{ errorMsg }}</p>
+    {% endif %}
+    <p>Trips</p>
+    <table id="tripsTable">
+
+        <tr>
+            <th>ID</th>
+            <th>Train Number</th>
+            <th>From</th>
+            <th>To</th>
+            <th>Date</th>
+            <th>Departure Time</th>
+            <th>Arrival Time</th>
+            <th>Seats</th>
+            <th>Cost</th>
+            <th>Book</th>
+        </tr>
+
+        {% for trip in trips %}
+        {% if trip.isPast and trip.Remaining_seats > 0 %}
+        <tr id="{{trip.id}}">
+            <td>{{trip.id}}</td>
+            <td>{{ trip.train.id }}</td>
+            <td>{{trip.source.stationName}}</td>
+            <td>{{trip.destination.stationName}}</td>
+            <td>{{trip.day}}</td>
+            <td>{{trip.start_Time}}</td>
+            <td>{{trip.end_Time}}</td>
+            <td>
+                <select>
+                    <option selected hidden>Seats</option>
+                    {% tripSeat trip as seats %}
+                    {% for seat in seats %}
+                    <option disabled>{{seat}}</option>
+                    {% endfor %}
+                </select>
+            </td>
+            <td>{{trip.price}}</td>
+            <td>
+                <a href="{% url 'blog:certainTrip' trip.id %}"><button>Book</button></a>
+            </td>
+        </tr>
+        {% endif %}
+        {% empty %}
+        <tr id="notrip">
+            <td colspan="10">No Trips Available</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+</div>
+<script src="{% static 'js/home.js' %}"> </script>
+
+{% endblock content %}
