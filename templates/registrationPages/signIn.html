@@ -1,0 +1,29 @@
+﻿<!-- Updated: Add migration for book seats -->
+<!-- Updated: Implement responsive navigation -->
+<!-- Updated: Add responsive design to templates -->
+<!-- Updated: Create Seat model -->
+{% extends "base.html" %}
+{% load static %}
+{% block head %}
+<link rel="stylesheet" href="{% static 'css/signIn.css' %}">
+{% endblock%} {% block title %} Sign In {% endblock %} {% block content %}
+<div class="signin">
+    <form method="POST" action="{% url 'blog:signInForm' %}">
+        {% csrf_token %}
+        {% if errorMsg %}
+        <p class="errorMessage" style="color: red;">{{ errorMsg }}</p>
+        {% endif %}
+        <label class="mainLabels">Username :</label>
+        <input type="text" placeholder="Username" name="username"><br>
+        <label class="mainLabels">Password :</label>
+        <input type="password" placeholder="Password" id="pass" name="password"><br><br>
+        <button type="submit" class="logInBtn">Sign In</button>
+    </form>
+
+    <div class="notAcc">
+        <p class="text-muted">Don't have an account?
+            <a class="ml-2" href="{% url 'blog:signUp' %}">Sign up</a>
+        </p>
+    </div>
+</div>
+{% endblock %}
