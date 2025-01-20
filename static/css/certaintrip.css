@@ -1,0 +1,141 @@
+﻿/* Updated: Add past trip filtering logic */
+/* Updated: Resolve timezone issues */
+/* Updated: Style home page */
+/* Updated: Add migration for book seats */
+form {
+  width:600px;
+}
+
+.rightSide {
+  float:right;
+  color: white;
+  font-size: 20px;
+}
+
+.leftSide {
+  float:left;
+  color: white;
+  font-size: 20px;
+}
+
+h1{
+  color: white;
+  margin-left: 20%;
+}
+
+p{
+  display: inline-block;
+  color: white;
+  font-size: 20px;
+
+}
+
+.container {
+  position: relative;
+  margin-right:46%;
+}
+
+.vertical-center {
+  margin: 0;
+  position: absolute;
+  right: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+.cash{
+  color: white;
+  font-size: 20px;
+}
+
+.credit_card{
+    color: white;
+    font-size: 20px;
+}
+
+#textBox{
+  position: absolute;
+  top: 385px;
+  margin-left: 610px;
+  size: 10;
+
+}
+
+.Body{
+  margin-top: 6%;
+  margin-left: 25%;
+  background-color: rgba(1, 17, 24, 0.7);
+  width: 750px;
+  padding-left: 5%;
+}
+
+.Payment{
+  margin-left: 15%;
+  margin-top: 29%;
+  
+}
+
+h1{
+  margin-left: 29%;
+}
+
+.in{
+  height: 25px;
+  border-radius: 12px;
+  background-color: rgba(255, 254, 254, 0.7);
+  font-size: 16px;
+  color:black;
+  text-align: center;
+}
+
+select, label[value="seats"]{
+  margin-left: 25%;
+}
+
+select{
+  margin-top: 1%;
+}
+
+.cBox{
+  color:white;
+  font-size: 20px;
+  margin-left: 20%;
+}
+
+#price{
+  color: black;
+  border-radius: 12px;
+  background-color: rgba(255, 254, 254, 0.7);
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 5%;
+}
+
+.creditInfo{
+  margin-top: 9.5%;
+}
+
+#submit{
+  margin-right: 10px;
+  margin-left: 50px;
+  border-radius: 15px;
+  text-align: center;
+  text-decoration: none;
+  outline: none;
+  color: #fff;
+  background-color: rgba(87, 8, 18);
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 7px #999;
+  height: 40px;
+  width: 100px;
+  margin-bottom: 2%;
+  margin-left: 37%;
+}
+
+#submit:active {
+  background-color: rgba(87, 8, 18);
+  box-shadow: 0 2px #666;
+  transform: translateY(4px);
+}
+
