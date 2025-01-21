@@ -1,0 +1,48 @@
+﻿/* Updated: Implement home view with trip listing */
+/* Updated: Fix AJAX request handling */
+/* Updated: Style sign in and sign up pages */
+/* Updated: Implement home view with trip listing */
+* {
+    box-sizing: border-box;
+}
+
+.trips p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+    color: whitesmoke;
+    text-align: center;
+    padding-top: 0.5px;
+}
+
+.trips {
+    margin-top: 4%;
+    margin-left: 20%;
+    background: rgba(1, 17, 24, 0.7);
+    width: 1000px;
+    height: 670px;
+    overflow: scroll;
+}
+
+table,
+th,
+td {
+    margin-top: -3%;
+    border: 1px solid black;
+    table-layout: fixed;
+    text-align: center;
+}
+
+th {
+    width: 133.3px;
+    height: 40px;
+    font-size: 20px;
+    color: whitesmoke;
+    font-weight: bold;
+}
+
+td {
+    width: 114.28px;
+    height: 50px;
+    font-size: 17px;
+    color: whitesmoke;
+}
