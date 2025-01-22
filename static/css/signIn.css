@@ -1,0 +1,93 @@
+﻿/* Updated: Create sign in view and authentication */
+/* Updated: Fix booking cancellation time check */
+/* Updated: Style my trips page */
+/* Updated: Create sign in view and authentication */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    text-align: center;
+    align-items: center;
+}
+
+.signin {
+    width: 40%;
+    margin-top: 15%;
+    margin-left: 30%;
+    margin-right: 5%;
+    background: rgba(1, 17, 24, 0.8);
+    text-align: center;
+}
+
+form {
+    text-align: center;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+label {
+    color: white;
+}
+
+.mainLabels {
+    font-size: 20px;
+}
+
+.logInBtn {
+    height: 35px;
+    width: 100px;
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 10px;
+    margin-left: 50px;
+    border-radius: 15px;
+    text-align: center;
+    text-decoration: none;
+    outline: none;
+    color: #fff;
+    background-color: rgba(87, 8, 18);
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 7px #999;
+}
+
+input {
+    margin-top: 20px;
+    font-size: 15px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    padding-top: 10px;
+    color: black;
+    text-align: center;
+}
+
+input::placeholder {
+    text-align: center;
+}
+
+.logInBtn:hover {
+    background-color: rgb(33, 53, 156);
+}
+
+.logInBtn:active {
+    background-color: rgba(87, 8, 18);
+    box-shadow: 0 2px #666;
+    transform: translateY(4px);
+}
+
+.notAcc {
+    padding-bottom: 15px;
+    color: white;
+}
+
+.text-muted {
+    font-size: 15px;
+}
+
+.text-muted a {
+    color: rgb(160, 202, 236);
+}
