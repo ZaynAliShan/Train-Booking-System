@@ -1,0 +1,85 @@
+﻿/* Updated: Implement user profile view */
+/* Updated: Resolve template rendering issues */
+/* Updated: Style trip detail page */
+/* Updated: Implement user profile view */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+    align-items: center;
+}
+
+.signup {
+    width: 40%;
+    margin-top: 8%;
+    margin-left: 30%;
+    margin-right: 5%;
+    background: rgba(1, 17, 24, 0.7);
+    text-align: center;
+}
+
+#adm{
+    margin-right: 12px;
+}
+form {
+    text-align: center;
+    align-items: center;
+    padding-bottom: 30px;
+}
+
+label {
+    color: white;
+    font-size: 20px;
+}
+
+input {
+    margin-top: 20px;
+    font-size: 15px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    padding-top: 10px;
+    color: black;
+    text-align: center;
+}
+
+input::placeholder {
+    text-align: center;
+}
+
+.signUpBtn {
+    height: 35px;
+    width: 100px;
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 15px;
+    text-align: center;
+    text-decoration: none;
+    outline: none;
+    color: #fff;
+    background-color: rgba(87, 8, 18);
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 7px #999;
+    padding-bottom: 15px;
+}
+
+
+.signUpBtn:hover {
+    background-color:rgb(33, 53, 156);
+}
+
+.signUpBtn:active {
+    background-color: rgba(87, 8, 18);
+    box-shadow: 0 2px #666;
+    transform: translateY(4px);
+}
+
+.choice{
+    font-size: 18px;
+    font-weight: normal;
+}
