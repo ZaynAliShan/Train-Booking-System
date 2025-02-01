@@ -1,4 +1,5 @@
-﻿# Updated: Configure URL routing
+﻿# Updated: Add booking confirmation messages
+# Updated: Configure URL routing
 # Updated: Improve booking confirmation
 # Updated: Implement trip filtering and search
 # Updated: Add static files configuration
