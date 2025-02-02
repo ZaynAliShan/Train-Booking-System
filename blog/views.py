@@ -1,4 +1,5 @@
-﻿# Updated: Add .gitignore for Django project
+﻿# Updated: Create base template with navigation
+# Updated: Add .gitignore for Django project
 # Updated: Add booking cancellation restrictions
 # Updated: Add date validation for bookings
 # Updated: Set up project structure and base templates
