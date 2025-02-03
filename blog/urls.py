@@ -1,4 +1,5 @@
-﻿# Updated: Create Station model
+﻿# Updated: Design home page template
+# Updated: Create Station model
 # Updated: Implement seat selection UI
 # Updated: Improve booking seat selection
 # Updated: Configure URL routing
