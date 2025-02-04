@@ -1,4 +1,5 @@
-﻿# Updated: Add validation to Train model
+﻿# Updated: Create sign in page template
+# Updated: Add validation to Train model
 # Updated: Improve user authentication flow
 # Updated: Design home page template
 # Updated: Create Station model
