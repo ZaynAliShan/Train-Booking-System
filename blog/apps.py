@@ -1,4 +1,5 @@
-﻿# Updated: Implement seat management in Trip model
+﻿# Updated: Create my trips page template
+# Updated: Implement seat management in Trip model
 from django.apps import AppConfig
 
 
