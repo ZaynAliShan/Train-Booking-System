@@ -1,4 +1,5 @@
-﻿// Updated: Add my trips view for user bookings
+﻿// Updated: Add profile page JavaScript
+// Updated: Add my trips view for user bookings
 // Updated: Fix static files loading
 // Updated: Add JavaScript for form validation
 // Updated: Add my trips view for user bookings
