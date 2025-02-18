@@ -1,4 +1,5 @@
-﻿// Updated: Implement booking functionality
+﻿// Updated: Add user validation JavaScript
+// Updated: Implement booking functionality
 // Updated: Fix user session handling
 // Updated: Add profile page JavaScript
 // Updated: Implement booking functionality
