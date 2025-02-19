@@ -1,4 +1,5 @@
-﻿// Updated: Add cancel booking feature
+﻿// Updated: Implement AJAX form submissions
+// Updated: Add cancel booking feature
 // Updated: Add input sanitization
 // Updated: Implement trip booking JavaScript
 // Updated: Add cancel booking feature
