@@ -1,4 +1,5 @@
-﻿// Updated: Implement profile update functionality
+﻿// Updated: Add dynamic seat selection UI
+// Updated: Implement profile update functionality
 // Updated: Fix CSS layout issues
 // Updated: Add user validation JavaScript
 // Updated: Implement profile update functionality
