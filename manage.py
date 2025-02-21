@@ -1,4 +1,5 @@
-﻿# Updated: Add logout functionality
+﻿# Updated: Improve user interaction feedback
+# Updated: Add logout functionality
 #!/usr/bin/env python
 """Django's command-line utility for administrative tasks."""
 import os
