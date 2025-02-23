@@ -1,4 +1,5 @@
-﻿# Updated: Implement trip filtering and search
+﻿# Updated: Add past trip filtering
+# Updated: Implement trip filtering and search
 # Updated: Configure Django settings and installed apps
 # Updated: Add past trip filtering
 # Updated: Add AJAX support for profile updates
