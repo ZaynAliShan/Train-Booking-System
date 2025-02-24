@@ -1,4 +1,5 @@
-﻿# Updated: Add date validation for bookings
+﻿# Updated: Improve booking confirmation
+# Updated: Add date validation for bookings
 # Updated: Add static files configuration
 """
 WSGI config for Home project.
