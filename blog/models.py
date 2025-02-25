@@ -1,4 +1,5 @@
-﻿# Updated: Add booking confirmation messages
+﻿# Updated: Implement seat selection UI
+# Updated: Add booking confirmation messages
 # Updated: Configure URL routing
 # Updated: Improve booking confirmation
 # Updated: Implement trip filtering and search
