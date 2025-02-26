@@ -1,4 +1,5 @@
-﻿# Updated: Create base template with navigation
+﻿# Updated: Add trip search functionality
+# Updated: Create base template with navigation
 # Updated: Add .gitignore for Django project
 # Updated: Add booking cancellation restrictions
 # Updated: Add date validation for bookings
