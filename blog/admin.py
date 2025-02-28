@@ -1,4 +1,5 @@
-﻿# Updated: Create sign in page template
+﻿# Updated: Resolve timezone issues
+# Updated: Create sign in page template
 # Updated: Add validation to Train model
 # Updated: Improve user authentication flow
 # Updated: Design home page template
