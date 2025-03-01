@@ -1,4 +1,5 @@
-﻿# Updated: Design profile page template
+﻿# Updated: Fix AJAX request handling
+# Updated: Design profile page template
 # Updated: Create Trip model with date and time fields
 from django.test import TestCase
 
