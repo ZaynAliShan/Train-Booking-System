@@ -1,4 +1,5 @@
-﻿# Updated: Create my trips page template
+﻿# Updated: Improve form validation
+# Updated: Create my trips page template
 # Updated: Implement seat management in Trip model
 from django.apps import AppConfig
 
