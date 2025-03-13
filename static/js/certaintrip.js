@@ -1,4 +1,5 @@
-﻿// Updated: Implement trip booking JavaScript
+﻿// Updated: Add relationships between models
+// Updated: Implement trip booking JavaScript
 // Updated: Create certain trip detail view
 // Updated: Improve database queries
 // Updated: Implement home page JavaScript
