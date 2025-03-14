@@ -1,4 +1,5 @@
-﻿// Updated: Implement AJAX form submissions
+﻿// Updated: Create initial database migrations
+// Updated: Implement AJAX form submissions
 // Updated: Add cancel booking feature
 // Updated: Add input sanitization
 // Updated: Implement trip booking JavaScript
