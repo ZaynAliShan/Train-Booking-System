@@ -1,4 +1,5 @@
-﻿// Updated: Add dynamic seat selection UI
+﻿// Updated: Add migration for book seats
+// Updated: Add dynamic seat selection UI
 // Updated: Implement profile update functionality
 // Updated: Fix CSS layout issues
 // Updated: Add user validation JavaScript
