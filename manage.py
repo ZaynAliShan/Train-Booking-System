@@ -1,4 +1,5 @@
-﻿# Updated: Improve user interaction feedback
+﻿# Updated: Implement seat availability tracking
+# Updated: Improve user interaction feedback
 # Updated: Add logout functionality
 #!/usr/bin/env python
 """Django's command-line utility for administrative tasks."""
