@@ -1,4 +1,5 @@
-﻿# Updated: Add seat availability checking
+﻿# Updated: Add price calculation to Trip model
+# Updated: Add seat availability checking
 # Updated: Improve error handling in views
 # Updated: Update README documentation
 # Updated: Add seat availability checking
