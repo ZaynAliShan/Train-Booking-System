@@ -1,4 +1,5 @@
-﻿# Updated: Add past trip filtering
+﻿# Updated: Add past trip filtering logic
+# Updated: Add past trip filtering
 # Updated: Implement trip filtering and search
 # Updated: Configure Django settings and installed apps
 # Updated: Add past trip filtering
