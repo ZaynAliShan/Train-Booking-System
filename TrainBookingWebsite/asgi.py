@@ -1,4 +1,5 @@
-﻿# Updated: Add booking cancellation restrictions
+﻿# Updated: Create sign up view and form handling
+# Updated: Add booking cancellation restrictions
 # Updated: Improve booking seat selection
 # Updated: Set up project structure and base templates
 """
