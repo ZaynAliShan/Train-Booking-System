@@ -1,4 +1,5 @@
-﻿# Updated: Implement seat selection UI
+﻿# Updated: Create sign in view and authentication
+# Updated: Implement seat selection UI
 # Updated: Add booking confirmation messages
 # Updated: Configure URL routing
 # Updated: Improve booking confirmation
