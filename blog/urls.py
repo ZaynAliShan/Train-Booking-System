@@ -1,4 +1,5 @@
-﻿# Updated: Fix seat booking logic
+﻿# Updated: Add my trips view for user bookings
+# Updated: Fix seat booking logic
 # Updated: Design home page template
 # Updated: Create Station model
 # Updated: Implement seat selection UI
