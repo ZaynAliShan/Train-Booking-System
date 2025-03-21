@@ -1,4 +1,5 @@
-﻿# Updated: Resolve timezone issues
+﻿# Updated: Implement booking functionality
+# Updated: Resolve timezone issues
 # Updated: Create sign in page template
 # Updated: Add validation to Train model
 # Updated: Improve user authentication flow
