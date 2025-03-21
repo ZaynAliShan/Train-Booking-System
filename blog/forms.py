@@ -1,4 +1,5 @@
-﻿# Updated: Fix date comparison in trip validation
+﻿# Updated: Create certain trip detail view
+# Updated: Fix date comparison in trip validation
 # Updated: Create sign up page template
 # Updated: Create Train model with source and destination
 # Updated: Add trip search functionality
